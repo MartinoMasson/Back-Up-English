@@ -1,0 +1,47 @@
+{
+    "historia": [
+        {
+            "anio": "2018-2019",
+            "titulo": "Comienzos y Crecimiento",
+            "parrafos": [
+                "Nace un proyecto de asistir a estudiantes de nivel primario y secundario en las materias inglés y matemática. Con una base de 10 alumnos inicialmente en febrero de 2018. El proyecto crece paulatinamente, alcanzando un promedio de 50 estudiantes al finalizar 2019.",
+                "Durante este período se trabajó empíricamente para escuchar y relevar necesidades educativas del mercado, lineamientos escolares, requerimientos de formación personalizada y nuevos modelos tecnológicos de educación."
+            ]
+        },
+        {
+            "anio": "2020",
+            "titulo": "Período de Pandemia",
+            "parrafos": [
+                "La pandemia obligó a un cambio de paradigma forzoso en la enseñanza de la lengua extranjera y en el avance de programas educativos digitales.",
+                "Se propaga la virtualidad como modelo de comunicación. Se incorporan medios digitales de vanguardia, una biblioteca virtual y herramientas de formación online con aprendizaje interactivo.",
+                "El entorno lúdico y la metodología Montessori fueron claves para atender necesidades pedagógicas especiales. Se utilizó material lúdico-didáctico de Fish&Chips, diseñado por Magalí de la Canal, que aportó recursos para observación, comprensión y conversación."
+            ]
+        },
+        {
+            "anio": "2022",
+            "titulo": "Consolidación como Instituto",
+            "parrafos": [
+                "Back Up se consolida como Instituto de Inglés, abarcando apoyo escolar, universitario y formación específica en programas Work & Travel, Work & Holiday, examen IELTS y exámenes KET, PET y FIRST.",
+                "Se incorporan profesores de trayectoria y estudiantes avanzados del profesorado de inglés."
+            ]
+        },
+        {
+            "anio": "2025",
+            "titulo": "Alianza con EF Education First",
+            "parrafos": [
+                "Con la mirada al futuro y las nuevas posibilidades del mercado, Back Up se suma a la oferta de programas educativos en el exterior, formando una alianza académica con la reconocida empresa EF Education First.",
+                "EF ofrece cursos personalizados de idiomas para todas las edades, en más de 50 destinos, con más de 60 años de trayectoria.",
+                "Actualmente contamos con un equipo de 5 profesores, cuatro aulas digitalizadas, más de 80 estudiantes por año y la premisa del trabajo individualizado."
+            ]
+        },
+        {
+            "anio": "2026",
+            "titulo": "Mirando al Futuro",
+            "parrafos": [
+                "Seguiremos buscando nuevas propuestas y servicios educativos.",
+                "Ya está en marcha el primer contingente de estudiantes mayores de 50 rumbo a Londres en un viaje educativo.",
+                "Mantenemos firme nuestro compromiso con aquello más valioso que podemos atesorar: el conocimiento y la educación."
+            ]
+        }
+    ]
+}

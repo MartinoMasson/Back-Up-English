@@ -1,0 +1,39 @@
+{
+    "profesores": [
+        {
+            "nombre": "Marisa Aguilar",
+            "imagen": "images/profesores/marisa_aguilar.png",
+            "titulo": "Directora y Fundadora",
+            "especialidad": "Matemáticas e Inglés",
+            "descripcion": "Profesional con más de 30 años de experiencia en el ámbito administrativo–financiero. Licenciada en Administración y Máster en Presupuestos y Proyectos Financieros. Su formación bilingüe (Cultural Inglesa de Buenos Aires – Olivos, First Certificate) y numerosos cursos en fonética, conversación e inglés de negocios impulsaron la creación de un espacio educativo propio."
+        },
+        {
+            "nombre": "Simón Abraham",
+            "imagen": "images/profesores/simon_abraham.png",
+            "titulo": "Ingeniero de Sistemas",
+            "especialidad": "Matemática e Inglés",
+            "descripcion": "Actualmente con certificación First Certificate tras años de educación en el idioma inglés en institutos privados y estudiante avanzado de la carrera de Ingeniería en Sistemas."
+        },
+        {
+            "nombre": "Tomas Almada",
+            "imagen": "images/profesores/tomas_almada.png",
+            "titulo": "Estudiante avanzado del profesorado de Inglés",
+            "especialidad": "Inglés",
+            "descripcion": "Nos acompaña hace tres años en el logro de objetivos escolares de estudiantes de nivel primario y secundario y en la formación de exámenes internacionales."
+        },
+        {
+            "nombre": "Uriel Garcia",
+            "imagen": "images/profesores/uriel_garcia.png",
+            "titulo": "Estudiante avanzado del profesorado de Inglés",
+            "especialidad": "Inglés",
+            "descripcion": "De reciente incorporación, apoyando y trabajando en el logro de objetivos escolares de estudiantes de nivel primario y secundario."
+        },
+        {
+            "nombre": "María Julia",
+            "imagen": "images/profesores/maria_julia.png",
+            "titulo": "Traductora",
+            "especialidad": "Más de 20 años enseñando inglés",
+            "descripcion": "Mi metodología de enseñanza es ágil y divertida. Intento darles las herramientas necesarias para que cada alumno logre autonomía en su propio proceso. Me gusta mucho el dinamismo y la entrega mutua en cada encuentro donde cada uno pueda animarse a hablar de manera divertida y sin una estructura fija de contenidos. ¡Todo lo que esté en inglés, sirve!"
+        }
+    ]
+}

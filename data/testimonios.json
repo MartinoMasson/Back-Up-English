@@ -1,0 +1,31 @@
+{
+    "alumnos": [
+        {
+            "rating": 5,
+            "nombre": "Tomas Donati",
+            "comentario": "Exelente profesosa. Explica de matera clara y dinamica. ¡Aprender con ella es un gusto!"
+        },
+        {
+            "rating": 5,
+            "nombre": "Mateo Mauro",
+            "comentario": "Muy buena profe. Siempre atenta y con mucha paciencia. 100% recomendable."
+        },
+        {
+            "rating": 5,
+            "nombre": "Delfina Ferreyra",
+            "comentario": "Sus clases son super entendibles y facil de enteder. 100% recomendable."
+        },
+        {
+            "rating": 5,
+            "nombre": "Carmelo Roca",
+            "imagen": "images/alumnos/Carmelo_Roca.png",
+            "comentario": "un año de clases y estudio super intenso, pero gracias a eso logre aprobar el examen, eternamente agradecido a la profe aguilar"
+        },
+        {
+            "rating": 5,
+            "nombre": "María Montani",
+            "imagen": "images/alumnos/Maria_Montani.png",
+            "comentario": "Marisa hace que aprender inglés sea divertido, fácil y llevadero. Método no convencional, 100% garantizado."
+        }
+    ]
+}
